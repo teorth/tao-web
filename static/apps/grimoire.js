@@ -1873,10 +1873,11 @@
     // 18.6: transitivity (QED 24.1b) — a single rewrite of the first equation along the second.
     { id: '18.6', kind: 'lemma', leanName: "Eq.trans'", chapter: 18, sorts: [OMEGA], consts: [cO('α'), cO('β'), cO('γ')], terms: [alpha, beta, gamma],
       givens: [binding('hab', eq(alpha, beta)), binding('hbc', eq(beta, gamma))], formulas: [], goal: eq(alpha, gamma), prereqs: ['18.1'], qed: '24.1(b)', hint: 'Rewrite the β in hab along hbc. One brew.', needs: [] },
-    // 18.7: congruence as a ↔ — needs BOTH directions, so it reuses the minted Eq.symm' to rewrite backwards.
+    // 18.7: congruence as a ↔. Meant to need both directions, and so the minted Eq.symm'; a reader's
+    // record takes `Iff.refl'` and rewrites one α of P(α) ↔ P(α), which is the whole lemma in two moves.
     { id: '18.7', kind: 'lemma', leanName: "Eq.congr_iff'", chapter: 18, sorts: [OMEGA], preds: [{ name: 'P', argSorts: [OMEGA], resultSort: PROP }], consts: [cO('α'), cO('β')], terms: [alpha, beta],
       givens: [binding('hab', eq(alpha, beta))], formulas: [appE('P', [alpha]), appE('P', [beta])],
-      goal: IFF(appE('P', [alpha]), appE('P', [beta])), prereqs: ['18.5'], hint: "Rewriting along hab gives EITHER direction of the ↔, according to which occurrence of α you rewrite — so both halves come out of one implication, P(α) → P(α), and the equation never has to be flipped. Impl.idem hands you that implication for nothing. (Assuming P(α) and discharging it builds the same thing and costs a move more; doing it with the Eq.symm' you have just proved costs four more, and is worth seeing once: a minted lemma asks for its constants as terms.)", needs: [] },
+      goal: IFF(appE('P', [alpha]), appE('P', [beta])), prereqs: ['18.5'], hint: "The ↔ does not have to be assembled from its two halves: Iff.refl' hands you P(α) ↔ P(α) for nothing, and rewriting along hab turns one of its two occurrences of α into β — whichever one you abstract — which is the goal. The equation is never flipped. (Rewriting that same P(α) → P(α) twice, once each way, and joining the two implications with Iff.intro costs two moves more; doing it with the Eq.symm' you have just proved costs four more again, and is worth seeing once: a minted lemma asks for its constants as terms.)", needs: [] },
     // SETS. Two sets are equal when they have the same members, so each law below
     // is the propositional law of Chapter 2 or 6, transported through membership by extensionality.
     { id: '18.8', kind: 'lemma', leanName: "union_comm'", chapter: 18, sorts: [SET],
@@ -2224,7 +2225,7 @@
     '15.1': 1, '15.3': 1, '15.2': 3, '15.4': 2, '15.5': 10, '15.6': 6, '15.7': 4, '15.8': 9, '15.9': 7, '15.10': 9, '15.11': 4, '15.12': 5, '15.13': 5, '15.14': 14, '15.15': 5, '15.16': 4, '15.17': 8, '15.18': 8, '15.19': 8, '15.20': 5, '15.21': 19,
     '16.1': 4, '16.2': 7,
     '17.1': 3, '17.2': 1, '17.3': 1, '17.4': 1,
-    '18.1': 1, '18.3': 1, '18.2': 1, '18.4': 1, '18.5': 2, '18.6': 1, '18.7': 4, '18.8': 16, '18.9': 16, '18.10': 35, '18.11': 30, '18.12': 30, '18.13': 35,
+    '18.1': 1, '18.3': 1, '18.2': 1, '18.4': 1, '18.5': 2, '18.6': 1, '18.7': 2, '18.8': 16, '18.9': 16, '18.10': 35, '18.11': 30, '18.12': 30, '18.13': 35,
     '19.1': 3, '19.2': 3, '19.3': 13, '19.4': 5, '19.5': 17,
     '20.1': 8, '20.2': 17, '20.3': 19, '20.4': 22, '20.5': 7, '20.6': 18, '20.7': 5,
   };
@@ -2273,7 +2274,7 @@
     '15.18': { who: 'Kantian', date: '2026-11-18' },
     '15.19': { who: 'Kantian', date: '2026-11-18' },
     '15.20': { who: 'Kantian', date: '2026-11-18' },
-    '18.7': { who: 'Kantian', date: '2026-11-24' },   // 4, off the 5 Leaving Leaves held
+    '18.7': { who: 'an anonymous reader', date: '2026-11-28' },   // 2, off the 4 Kantian held
     '18.8': { who: 'Kantian', date: '2026-11-24' },
     '18.9': { who: 'Kantian', date: '2026-11-24' },
     '18.10': { who: 'Kantian', date: '2026-11-24' },   // 35, off 48 — the largest cut in the game so far

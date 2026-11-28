@@ -802,16 +802,14 @@ const SOL = {
   '18.5': s => { s.ce('rw', Eq(beta, alpha), s.c('Eq.refl', F(alpha)), 'hab'); },
   // 24.5 transitivity: rewrite β in `α = β` along `β = γ`
   '18.6': s => { s.ce('rw', Eq(alpha, gamma), 'hab', 'hbc'); },
-  // 24.6 congruence. A RECORD (4, was 5, and 8 before that). Rewriting along α = β gives EITHER
-  // direction depending on which occurrence of α you rewrite, so both halves of the ↔ come from one
-  // implication and Eq.symm' goes unused. That implication is P(α) → P(α), and Kantian's record gets it
-  // for nothing from `Impl.idem` instead of paying two moves to assume P(α) and discharge it — the same
-  // move that took a move off 7.13.
+  // 24.6 congruence. A RECORD (2, was 4, 5 and 8 before that), and the level's own idea has drained
+  // away with each one: it was built to need Eq.symm' for the backwards direction; then rewriting a
+  // chosen occurrence of α gave either direction from one P(α) → P(α); now the ↔ is never assembled
+  // at all. `Iff.refl'` IS P(α) ↔ P(α), and the goal is one rewrite away from it.
   '18.7': s => {
-    const refl = s.c('Impl.idem', F(Pp(alpha)));                          // P(α) → P(α)
-    const fwd = s.ce('rw', IMPLIES(Pp(alpha), Pp(beta)), refl, 'hab');    // rewrite the α on the right
-    const bwd = s.ce('rw', IMPLIES(Pp(beta), Pp(alpha)), refl, 'hab');    // and the one on the left
-    s.c('Iff.intro', fwd, bwd);
+    // P(α) ↔ P(α) for nothing, then rewrite ONE of its two α's: the ↔ never has to be assembled.
+    const refl = s.ce("Iff.refl'", IFF(Pp(alpha), Pp(alpha)), F(Pp(alpha)));
+    s.ce('rw', IFF(Pp(alpha), Pp(beta)), refl, 'hab');
   },
   // 22.10 (QED 22.8): ∀(P→¬Q),∀(¬Q→R),¬∃(R∧S) ⊢ ∀(P→¬S)
   // A RECORD (9, was 11, and 12 before that): `barbara` — instantiate a ∀-implication AND apply it — is
