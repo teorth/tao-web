@@ -301,6 +301,7 @@ sections:
     \ 7, 2026."
   - "[Golfing and stylistically aligning a proof using Claude Code](https://www.youtube.com/watch?v=l3SCK6V-BFw),\
     \ May 23, 2026."
+  - "[Reading the negative answer to the invariant subspace problem](https://www.youtube.com/watch?v=uMrZxpr8gWE), Dec 6, 2026. (Going through the recent negative solution of the problem for complex Hilbert spaces; the [paper](https://github.com/anthropics/formal-math/blob/main/isp-hilbert-spaces/paper.pdf) and its Lean formalization were written by an internal Claude research model.)"
 - title: Articles, talks, and interviews outside of Mastodon
   entries:
   - "[2015 Math Panel with Donaldson, Kontsevich, Lurie, Tao, Taylor, Milner](https://www.youtube.com/watch?v=eNgUQlpc1m0),\
