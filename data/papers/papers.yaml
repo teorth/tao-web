@@ -139,6 +139,9 @@ works:
     url: "https://arxiv.org/abs/2612.21477"
   - type: discussion
     url: "https://terrytao.wordpress.com/2026/12/15/a-motivated-explanation-of-the-negative-solution-to-the-invariant-subspace-problem/"
+  - type: note
+    url: "https://www.youtube.com/watch?v=uMrZxpr8gWE"
+    label: "video: reading the AI-written proof it explains"
   abstract: >-
     A motivated explanation of the recent negative solution to the invariant subspace problem, which constructs
     a bounded linear operator on a Hilbert space with no non-trivial closed invariant subspaces. The exposition
