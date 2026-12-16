@@ -212,6 +212,9 @@ works:
   - type: applet
     url: "apps/kakeya3d.html"
     label: "3D Kakeya-set applet"
+  - type: note
+    url: "https://www.youtube.com/watch?v=uvwozyIOOU4"
+    label: "video: reading a proof in all dimensions"
   abstract: >-
     A non-technical exposition of the Kakeya conjecture, why it matters, and the road to the solution of
     this conjecture in three dimensions by Hong Wang and Joshua Zahl.
