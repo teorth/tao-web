@@ -302,6 +302,7 @@ sections:
   - "[Golfing and stylistically aligning a proof using Claude Code](https://www.youtube.com/watch?v=l3SCK6V-BFw),\
     \ May 23, 2026."
   - "[Reading the negative answer to the invariant subspace problem](https://www.youtube.com/watch?v=uMrZxpr8gWE), Dec 6, 2026. (Going through the recent negative solution of the problem for complex Hilbert spaces; the [paper](https://github.com/anthropics/formal-math/blob/main/isp-hilbert-spaces/paper.pdf) and its Lean formalization were written by an internal Claude research model.)"
+  - "[Reading Alex Cohen’s digestion of the resolution of the Kakeya maximal conjecture](https://www.youtube.com/watch?v=uvwozyIOOU4), Dec 16, 2026. (Going through Cohen’s [high-level outline](https://courant.nyu.edu/~ac6074/KakeyaMaximalOutline.pdf) of a proof of the Kakeya maximal conjecture in every dimension, which he extracted from OpenAI’s AI-generated [proof](https://github.com/openai/math/blob/main/preprints/Local-smoothing-for-the-Euclidean-wave-equation-October-25-2026/paper.pdf) of the stronger local smoothing conjecture; the tube family is controlled by a Monge–Ampère energy, after complexifying the space of lines and extending the slice projections to the quaternions.)"
 - title: Articles, talks, and interviews outside of Mastodon
   entries:
   - "[2015 Math Panel with Donaldson, Kontsevich, Lurie, Tao, Taylor, Milner](https://www.youtube.com/watch?v=eNgUQlpc1m0),\
